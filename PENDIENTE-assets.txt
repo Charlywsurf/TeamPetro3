@@ -1,0 +1,2 @@
+El calendario fiestas_2026.png y los recursos nuevos (favicon.svg, holiday-garland.svg y pet-friendly.svg) están incluidos en img/.
+El proyecto original no incluía el resto de archivos gráficos referenciados por la web; para una copia íntegra de publicación, agregá también esos recursos originales dentro de img/.

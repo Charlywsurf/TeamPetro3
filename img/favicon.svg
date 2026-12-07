@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title">
+  <title id="title">Team Petro</title>
+  <rect x="2" y="2" width="60" height="60" rx="15" fill="#f7f3eb"/>
+  <rect x="2" y="2" width="60" height="60" rx="15" fill="none" stroke="#24594e" stroke-width="2.5"/>
+  <text x="8" y="22" fill="#24594e" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" letter-spacing=".2">team</text>
+  <text x="6" y="49" fill="#171514" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="800" letter-spacing="-1.8">Petro</text>
+  <path d="M43 15 57 6M44 17 58 23" fill="none" stroke="#b39152" stroke-linecap="round" stroke-width="2.5"/>
+  <circle cx="41" cy="14" r="3.5" fill="none" stroke="#b39152" stroke-width="2"/>
+  <circle cx="42" cy="18" r="3.5" fill="none" stroke="#b39152" stroke-width="2"/>
+</svg>
+

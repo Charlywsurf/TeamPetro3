@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Tienda Team Petro: catálogo de productos conectado a Supabase. Consultá disponibilidad y pedidos por WhatsApp.">
+  <meta name="theme-color" content="#171514">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Tienda Team Petro">
+  <meta property="og:description" content="Explorá el catálogo actualizado de Team Petro.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="estilos_tienda.css">
+  <link rel="manifest" href="/site.webmanifest">
+  <link rel="icon" href="/img/favicon_io/LOGO-TIJERA.png" type="image/png">
+  <title>Tienda Team Petro | Catálogo</title>
+</head>
+<body>
+  <header class="header">
+    <a class="brand" href="https://teampetro.ar/" aria-label="Volver al sitio de Team Petro">
+      <img src="/img/LOGO-TIJERA.png" alt="Team Petro">
+      <!-- <span>Team Petro <small>Recoleta · Buenos Aires</small></span> -->
+    </a>
+    <a class="header-link" href="https://teampetro.ar/#contacto">Contacto</a>
+  </header>
+  <main class="main">
+    <section class="intro" aria-labelledby="titulo-tienda">
+      <p class="eyebrow">Catálogo actualizado</p>
+      <h1 id="titulo-tienda">Tienda Team Petro</h1>
+      <p>Los productos y sus datos se cargan desde nuestro catálogo en línea.</p>
+    </section>
+    <section class="catalog" aria-label="Productos de la tienda">
+      <div class="catalog-heading">
+        <h2>Productos disponibles</h2>
+        <p>Consultá por disponibilidad y pedidos.</p>
+      </div>
+      <div id="estado-catalogo" class="catalog-status" role="status" aria-live="polite">
+        <span class="catalog-spinner" aria-hidden="true"></span>
+        <span>Cargando productos…</span>
+      </div>
+      <div class="listado" id="dato" aria-busy="true"></div>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="footer-brand">Team Petro <span>Recoleta · Buenos Aires</span></div>
+    <a class="footer-contact" href="https://wa.me/5491134070914" target="_blank" rel="noopener noreferrer">Consultar por WhatsApp</a>
+    <p>© 2026 Team Petro</p>
+  </footer>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script type="module" id="script-tienda" src="/main_tienda.js"></script>
+  <script>
+    (() => {
+      const catalog = document.getElementById("dato");
+      const status = document.getElementById("estado-catalogo");
+      const moduleScript = document.getElementById("script-tienda");
+      const showError = () => {
+        if (catalog.children.length || catalog.textContent.trim() || !status.textContent.includes("Cargando productos")) return;
+        catalog.setAttribute("aria-busy", "false");
+        status.classList.add("catalog-status--error");
+        status.innerHTML = '<span>No pudimos cargar el catálogo en este momento.</span><a href="https://wa.me/5491134070914?text=Hola%2C%20quisiera%20consultar%20por%20los%20productos" target="_blank" rel="noopener noreferrer">Consultar por WhatsApp</a>';
+      };
+      const observer = new MutationObserver(() => {
+        if (catalog.children.length || catalog.textContent.trim()) {
+          status.hidden = true;
+          catalog.setAttribute("aria-busy", "false");
+          observer.disconnect();
+        }
+      });
+      observer.observe(catalog, { childList: true, subtree: true, characterData: true });
+      moduleScript.addEventListener("error", showError);
+      window.setTimeout(showError, 15000);
+    })();
+  </script>
+</body>
+</html>

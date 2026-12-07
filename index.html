@@ -1,8 +1,15 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es-AR">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Team Petro Estilistas en Recoleta: coloración, balayage, tratamientos capilares, cortes, peinados y belleza. Reservá tu turno y conocé nuestros servicios." />
+    <meta name="theme-color" content="#171514" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Team Petro Estilistas | Recoleta" />
+    <meta property="og:description" content="Color, bienestar capilar y belleza en Recoleta. Conocé nuestros servicios y reservá tu turno." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <title>Team Petro Estilistas en Recoleta Bs As</title>
     <link rel="stylesheet" href="/estilos.css" />
     <!-- <link rel="stylesheet" href="css/normalize.css"> -->
@@ -10,23 +17,12 @@
       rel="stylesheet"
       href="https://unicons.iconscout.com/release/v4.0.8/css/line.css"
     />
-    <link
-      rel="stylesheet"
-      href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
-    />
     <link rel="stylesheet" href="/acordion.css" />
-    <link
-      rel="shortcut icon"
-      href="/img/favicon_io/LOGO-TIJERA.png"
-      type="image/x-icon"
-    />
-    <script
-      defer
-      src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"
-    ></script>
-    <script defer src="/jswiper.js"></script>
-    <script defer src="/main.js"></script>
+    <link rel="icon" type="image/svg+xml" href="img/favicon.svg" />
+    <link rel="shortcut icon" type="image/svg+xml" href="img/favicon.svg" />
+    <script defer src="/marcas-carousel.js"></script>
     <script defer src="/bar.js"></script>
+    <script defer src="/calendario-modal.js"></script>
     <script defer src="/acordion.js"></script>
     <!-- Elfsight Google Reviews | Untitled Google Reviews -->
     <script
@@ -37,13 +33,32 @@
   </head>
   <body>
     <header class="header">
+      <div class="holiday-garland" role="note" aria-label="Decoración de Navidad y Año Nuevo 2027">
+        <img class="holiday-garland__lights" src="img/holiday-garland.svg" alt="" />
+        <div class="holiday-garland__content" aria-hidden="true">
+          <svg class="holiday-garland__santa" viewBox="0 0 64 64" aria-hidden="true">
+  <path d="M9 43c8-5 15-10 21-18C38 16 43 9 48 5c0 13 4 22 13 30-13 4-29 7-52 8Z" fill="#b7443d" stroke="#8e302c" stroke-linejoin="round" stroke-width="2"/>
+  <path d="M9 42c13 1 29-2 49-8l5 8c-15 9-35 13-54 8-5-1-7-5-5-8 1-2 3-2 5-2Z" fill="#fff8ef" stroke="#e5d9c9" stroke-width="2"/>
+  <circle cx="49" cy="7" r="6" fill="#fff8ef" stroke="#e5d9c9" stroke-width="2"/>
+</svg>
+          <span class="holiday-garland__message">Navidad <span class="holiday-garland__separator">·</span> Año Nuevo 2027</span>
+          <svg class="holiday-garland__fireworks" viewBox="0 0 64 64" aria-hidden="true">
+  <g fill="none" stroke-linecap="round" stroke-width="2.8">
+    <path d="M12 15 8 9M17 12l-1-8M22 15l5-6M12 21l-7 1M18 21l-1 7" stroke="#d7b66e"/>
+    <path d="m45 11 3-7m2 10 7-3m-5 9 8 2m-13 0 2 7m-7-11-7 2" stroke="#c75a4c"/>
+    <path d="m33 43 0-8m0 16 0 8m-8-8-7 4m23-4 7 4m-19-9-6-5m16 5 6-5" stroke="#d7b66e"/>
+  </g>
+  <circle cx="33" cy="43" r="3.2" fill="#fff3d5"/>
+</svg>
+        </div>
+      </div>
       <nav class="nav">
-        <a href="#" class="logo"><img src="/img/LOGO-TIJERA.png" alt="" /></a>
-        <button class="nav-toggle">
+        <a href="#inicio" class="logo" aria-label="Team Petro, inicio"><img src="/img/LOGO-TIJERA.png" alt="Team Petro Estilistas" /></a>
+        <button class="nav-toggle" type="button" aria-label="Abrir menú" aria-controls="menu-principal" aria-expanded="false">
           <i class="uil uil-bars"></i><i class="uil uil-times"></i>
         </button>
 
-        <ul class="nav-menu nav-link">
+        <ul class="nav-menu nav-link" id="menu-principal">
           <li class="nav-menu-item">
             <a href="#reseñas" class="nav-menu-link nav-link">reseñas</a>
           </li>
@@ -65,14 +80,24 @@
           <li class="nav-menu-item">
             <a href="#contacto" class="nav-menu-link nav-link">contacto</a>
           </li>
+          <li class="nav-menu-item">
+            <a href="productos_tienda.html" class="nav-menu-link nav-link">tienda</a>
+          </li>
         </ul>
       </nav>
     </header>
 
-    <main class="main">
-      <div id="#" class="contenedor_cont">
-        <div class="contenedor_tit centrado">
-          <img src="/img/Brand-Section_History_Hero.jpg" alt="" />
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+    <main class="main" id="contenido">
+      <section id="inicio" class="contenedor_cont hero">
+        <div class="hero__media">
+          <img src="/img/Brand-Section_History_Hero.jpg" alt="Cabello con coloración y brillo saludable en Team Petro" fetchpriority="high" />
+        </div>
+        <div class="hero__content">
+          <p class="eyebrow">Estilistas en Recoleta · Buenos Aires</p>
+          <h1>Tu estilo, en manos expertas</h1>
+          <p class="hero__lead">Coloración personalizada, iluminación y bienestar capilar para resaltar tu esencia y cuidar tu cabello.</p>
+          <a class="button button--primary" href="https://wa.me/5491134070914?text=Hola%2C%20quisiera%20consultar%20por%20un%20turno" target="_blank" rel="noopener noreferrer">Consultar por WhatsApp</a>
         </div>
         <br />
         
@@ -94,50 +119,21 @@
           cabello cuidado y radiante!<br />
         </p>
         <br /><br /><br />
-<!-- Slider main container -->
-        <div class="swiper">
-          <!-- Additional required wrapper -->
-          <div class="swiper-wrapper">
-            <!-- Slides -->
-            <div class="swiper-slide">
-              <img src="/img/marcas/inoa.png" alt="" />
-            </div>
-            <div class="swiper-slide">
-              <img src="/img/marcas/sow.png" alt="" />
-            </div>
-            <div class="swiper-slide">
-              <img src="/img/marcas/kerastase.png" alt="" />
-            </div>
-            <div class="swiper-slide">
-              <img src="/img/marcas/loreal.png" alt="" />
-            </div>
-            <div class="swiper-slide">
-              <img src="/img/marcas/mac.png" alt="" />
-            </div>
-            <div class="swiper-slide">
-              <img src="/img/marcas/opi.png" alt="" />
-            </div>
-            <div class="swiper-slide">
-              <img src="/img/marcas/wella.png" alt="" />
-            </div>
-            <div class="swiper-slide">
-              <img src="/img/marcas/yellow.png" alt="" />
-            </div>
+<div class="brand-carousel" aria-label="Marcas profesionales">
+          <button class="carousel-control carousel-control--prev" type="button" aria-label="Ver marcas anteriores">‹</button>
+          <div class="brand-track" id="marcas-track" tabindex="0" aria-label="Marcas que usamos">
+            <div class="brand-slide"><img src="/img/marcas/inoa.png" alt="L’Oréal INOA" loading="lazy" decoding="async" /></div>
+            <div class="brand-slide"><img src="/img/marcas/sow.png" alt="SOW" loading="lazy" decoding="async" /></div>
+            <div class="brand-slide"><img src="/img/marcas/kerastase.png" alt="Kérastase" loading="lazy" decoding="async" /></div>
+            <div class="brand-slide"><img src="/img/marcas/loreal.png" alt="L’Oréal Professionnel" loading="lazy" decoding="async" /></div>
+            <div class="brand-slide"><img src="/img/marcas/mac.png" alt="MAC" loading="lazy" decoding="async" /></div>
+            <div class="brand-slide"><img src="/img/marcas/opi.png" alt="OPI" loading="lazy" decoding="async" /></div>
+            <div class="brand-slide"><img src="/img/marcas/wella.png" alt="Wella" loading="lazy" decoding="async" /></div>
+            <div class="brand-slide"><img src="/img/marcas/yellow.png" alt="Yellow" loading="lazy" decoding="async" /></div>
           </div>
-          <!-- If we need pagination -->
-          <div class="swiper-pagination"></div>
-
-          <!-- If we need navigation buttons -->
-          <div class="swiper-button-prev"></div>
-          <div class="swiper-button-next"></div>
-
-          <!-- If we need scrollbar -->
-          <div class="swiper-scrollbar"></div>
+          <button class="carousel-control carousel-control--next" type="button" aria-label="Ver marcas siguientes">›</button>
         </div>
-        <br /><br /><br /><br />
-        <p>
-
-      </div>
+      </section>
 
 
       <div class="separador"></div>
@@ -166,13 +162,13 @@
       <div class="separador"></div>
 
       <div id="horario" class="contenedor_cont">
-        <div class="contenedor_tit centrado">horario</div>
+        <h2 class="contenedor_tit centrado">horario</h2>
         <div class="horario">
           <i class="uil uil-clock"></i>
 
           <div class="horario_caja">
             <div class="separador"></div>
-            <p>martes a sabados from 10 am to 7 pm</p>
+            <p>Martes a sábados · 10:00 a 19:00</p>
             <!-- <div class="separador"></div>
             <h3>jueves 1/5<br>
             <h3>cerrado</h3> -->
@@ -191,24 +187,24 @@
       <div class="separador"></div>
 
       <div id="servicios" class="contenedor_cont servicios">
-        <div class="contenedor_tit centrado">servicios</div>
+        <h2 class="contenedor_tit centrado">servicios</h2>
         <div class="valores center">valores abril 2026</div>
         <div class="icons">
           <i class="uil uil-pricetag-alt"></i>
         </div>
-        <button class="accordion">masajes capilares</button>
+        <button class="accordion" type="button" aria-expanded="false">masajes capilares</button>
         <div class="panel">
-          <p>
+          <div class="service-copy">
             <br>
             lavado con masaje capilar 10 minutos $ 41.000 
             <br> <br>
             <div class="valores">los valores pueden cambiar sin previo aviso</div>
             
-          </p>
+          </div>
         </div>
-        <button class="accordion">lavados cortes y peinados</button>
+        <button class="accordion" type="button" aria-expanded="false">lavados cortes y peinados</button>
         <div class="panel">
-          <p>
+          <div class="service-copy">
             <br>
             lavado comun (desde) $ 25.000<br />
             lavado nutritivo loreal/seb/sow $ 35.000<br />
@@ -220,12 +216,12 @@
             peinado recogido $ 80.000 
             <br> <br>
             <div class="valores">los valores pueden cambiar sin previo aviso</div>
-          </p>
+          </div>
         </div>
 
-        <button class="accordion">tratamientos</button>
+        <button class="accordion" type="button" aria-expanded="false">tratamientos</button>
         <div class="panel">
-          <p>
+          <div class="service-copy">
             <br>
             tratamiento vitamino color/seb/alfaparf, lavado incluido $ 80.000<br />
             tratamiento molecular loreal, lavado incluido $ 99.000<br />
@@ -235,12 +231,12 @@
             OLAPLEX ORIGINAL PASO 1, 2 $ 126.000
             <br> <br>
             <div class="valores">los valores pueden cambiar sin previo aviso</div>
-          </p>
+          </div>
         </div>
 
-        <button class="accordion">coloraciones</button>
+        <button class="accordion" type="button" aria-expanded="false">coloraciones</button>
         <div class="panel">
-          <p>
+          <div class="service-copy">
             <br>
             color exiline/yellow / lavado incluido (raiz) $ 76.000<br />
             color difuso exiline/yellow / lavado incluido (raiz a punta un solo color) $
@@ -264,22 +260,22 @@
             dos trabajos tono sobre tono / lavado incluido $ 140.000<br />
             <br> <br>
             <div class="valores">los valores pueden cambiar sin previo aviso</div>
-          </p>
+          </div>
         </div>
-        <button class="accordion">balayages</button>
+        <button class="accordion" type="button" aria-expanded="false">balayages</button>
         <div class="panel">
-          <p>
+          <div class="service-copy">
             <br>
             balayage brown (desde) $247.000 <br>
             balayage blonde (desde) $296.000 <br>
             balayage platinado (desde) $356.000 <br>
             <br> <br>
             <div class="valores">los valores pueden cambiar sin previo aviso</div>
-          </p>
+          </div>
         </div>        
-        <button class="accordion">baños de luz, iluminacion, reflejos</button>
+        <button class="accordion" type="button" aria-expanded="false">baños de luz, iluminacion, reflejos</button>
         <div class="panel">
-          <p>
+          <div class="service-copy">
             <br>
             shampoo color con amoniaco (baño de luz) $ 62.000<br />
             shampoo color sin amoniaco INOA (baño de luz) $ 77.000<br />
@@ -287,13 +283,13 @@
             mechas con papel (desde) $ 340.000
             <br> <br>
             <div class="valores">los valores pueden cambiar sin previo aviso</div>
-          </p>
+          </div>
         </div>
-        <button class="accordion">
+        <button class="accordion" type="button" aria-expanded="false">
           botox, keratinas, alisados, planchados
         </button>
         <div class="panel">
-          <p>
+          <div class="service-copy">
             <br>
             botox o shock de keratina melena $ 112.000<br />
             botox o shock de keratina largo $ 140.000<br />
@@ -309,11 +305,11 @@
             alisado sin formol con trat. karseell muy largo $ 244.000 <br>
             <br> <br>
             <div class="valores">los valores pueden cambiar sin previo aviso</div>
-          </p>
+          </div>
         </div>
-        <button class="accordion">manos y pies</button>
+        <button class="accordion" type="button" aria-expanded="false">manos y pies</button>
         <div class="panel">
-          <p>
+          <div class="service-copy">
             <br>
             manicuria $ 39.000<br />
             manicuria semipermanente $ 45.000<br />
@@ -333,16 +329,16 @@
             <br> <br>
             <div class="valores">los valores pueden cambiar sin previo aviso</div>
             
-          </p>
+          </div>
         </div>
-        <button class="accordion">maquillajes</button>
+        <button class="accordion" type="button" aria-expanded="false">maquillajes</button>
         <div class="panel">
-          <p>
+          <div class="service-copy">
             <br>
             maquillaje social $ 180.000
             <br> <br>
             <div class="valores">los valores pueden cambiar sin previo aviso</div>
-          </p>
+          </div>
         </div>
         <div class="separador"></div>
         <br /><br />
@@ -361,7 +357,7 @@
       <div class="separador"></div>
 
       <div id="pago" class="contenedor_cont">
-        <div class="contenedor_tit centrado">formas de pago</div>
+        <h2 class="contenedor_tit centrado">formas de pago</h2>
         <div class="pago">
           <div class="icons">
             <i class="uil uil-dollar-alt"></i>
@@ -383,11 +379,12 @@
       <div class="separador"></div>
 
       <div id="ubicacion" class="contenedor_cont">
-        <div class="contenedor_tit centrado">ubicacion</div>
+        <h2 class="contenedor_tit centrado">ubicacion</h2>
         <div class="icons">
           <i class="uil uil-location-point"></i>
         </div>
         <iframe
+          title="Ubicación de Team Petro Estilistas en Recoleta"
           src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4101.5129962278925!2d-58.38660379999999!3d-34.5881798!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95bccaa4d0b3fdef%3A0xbc42e5f1aab66b65!2steam%20Petro%20estilistas!5e1!3m2!1ses-419!2sar!4v1740086467034!5m2!1ses-419!2sar"
           width="100%"
           height="300"
@@ -410,7 +407,7 @@
       <div class="separador"></div>
 
       <div id="gift" class="contenedor_cont gift">
-        <div class="contenedor_tit centrado">gift card</div>
+        <h2 class="contenedor_tit centrado">gift card</h2>
         <div class="icons">
           <i class="uil uil-gift"></i>
         </div>
@@ -469,10 +466,10 @@
       <div class="separador"></div>
 
       <div id="pet" class="contenedor_cont">
-        <div class="contenedor_tit centrado">we are pet friendly</div>
+        <h2 class="contenedor_tit centrado">we are pet friendly</h2>
         <div class="pet">
           <br />
-          <img src="/img/pet_friendly.png" alt="" />
+          <img src="/img/pet-friendly.svg" class="pet-friendly-icon" alt="Sello vectorial Pet Friendly de Team Petro" />
           <br /><br />
           <p>
             ¡En Team Petro amamos a los animales tanto como tú! Entendemos que
@@ -492,7 +489,7 @@
       <div class="separador"></div>
 
       <div id="contacto" class="contenedor_cont">
-        <div class="contenedor_tit centrado">contacto</div>
+        <h2 class="contenedor_tit centrado">contacto</h2>
         <div class="icons">
           <i class="uil uil-at"></i>
         </div>
@@ -504,18 +501,20 @@
             method="POST"
           >
             <div class="form1">
-              <input type="text" name="nombre" placeholder="Nombre" />
+              <input type="text" name="nombre" placeholder="Nombre" aria-label="Nombre" autocomplete="name" required />
             </div>
             <div class="form2">
-              <input type="text" name="telefono" placeholder="telefono" />
+              <input type="tel" name="telefono" placeholder="Teléfono" aria-label="Teléfono" autocomplete="tel" />
             </div>
             <div class="form3">
-              <input type="text" name="mail" placeholder="mail" />
+              <input type="email" name="mail" placeholder="Correo electrónico" aria-label="Correo electrónico" autocomplete="email" required />
             </div>
             <div class="form4">
               <textarea
                 name="texto"
-                placeholder="escribe tu mensaje"
+                placeholder="Escribí tu mensaje"
+                aria-label="Mensaje"
+                required
               ></textarea>
             </div>
             <div class="form5">
@@ -547,21 +546,30 @@
 
     <footer class="footer">
       <div class="contenedor-footer">
-        <a href="https://wa.me/+5491134070914" target="_blank"
+        <a href="https://wa.me/+5491134070914" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp Team Petro"
           ><i class="uil uil-whatsapp"></i
         ></a>
-        <a href="https://www.youtube.com/@TeamPetro" target="_blank"
+        <a href="https://www.youtube.com/@TeamPetro" target="_blank" rel="noopener noreferrer" aria-label="YouTube Team Petro"
           ><i class="uil uil-youtube"></i
         ></a>
-        <a href="https://www.instagram.com/teampetro.ok/" target="_blank"
+        <a href="https://www.instagram.com/teampetro.ok/" target="_blank" rel="noopener noreferrer" aria-label="Instagram Team Petro"
           ><i class="uil uil-instagram-alt"></i
         ></a>
-        <a href="productos_tienda.html" target="_blank"
+        <a href="productos_tienda.html" aria-label="Visitar la tienda"
           ><img src="/img/marcas/changuito.png" alt="" /></a>
-        <a href="#pet"><img src="/img/pet-friendly.png" alt="" /></a>
-        <a href="https://www.tiktok.com/@teampetro.ok"><img src="/img/tiktok.png" alt="" /></a>
+        <a href="#pet"><img src="/img/pet-friendly.svg" alt="Pet Friendly" /></a>
+        <a href="https://www.tiktok.com/@teampetro.ok" target="_blank" rel="noopener noreferrer" aria-label="TikTok Team Petro"><img src="/img/tiktok.png" alt="" /></a>
       </div>
     </footer>
-  </body>
+  
+    <dialog class="calendar-modal" id="calendar-modal" aria-labelledby="calendar-modal-title">
+      <div class="calendar-modal__content">
+        <button class="calendar-modal__close" type="button" aria-label="Cerrar calendario">×</button>
+        <h2 class="calendar-modal__sr-only" id="calendar-modal-title">Horarios especiales de Team Petro</h2>
+        <img src="img/fiestas_2026.png" alt="Calendario de horarios especiales de diciembre 2026 y enero 2027" />
+      </div>
+    </dialog>
+</body>
 </html>
-<a href=""></a>
+
+

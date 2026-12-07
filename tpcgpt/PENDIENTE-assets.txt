@@ -1,0 +1,4 @@
+Para completar el paquete antes de publicarlo:
+- Copiar el PNG findeano2026.png dentro de img/ con ese nombre. El modal lo abre automáticamente a los 10 segundos.
+- Incorporar la carpeta img/ original del sitio, que no está incluida entre los archivos fuente recibidos.
+- pet-friendly.svg ya está incluido en img/ y reemplaza el icono pixelado.

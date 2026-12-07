@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 220" role="img" aria-labelledby="title desc">
+  <title id="title">Pet Friendly</title>
+  <desc id="desc">Sello vectorial de bienvenida para mascotas.</desc>
+  <rect x="5" y="5" width="350" height="210" rx="34" fill="#f4eee8" stroke="#24594e" stroke-width="8"/>
+  <circle cx="180" cy="81" r="54" fill="#24594e"/>
+  <g fill="#fff">
+    <ellipse cx="180" cy="91" rx="20" ry="17"/>
+    <ellipse cx="151" cy="68" rx="10" ry="14" transform="rotate(-28 151 68)"/>
+    <ellipse cx="171" cy="55" rx="10" ry="14" transform="rotate(-8 171 55)"/>
+    <ellipse cx="192" cy="55" rx="10" ry="14" transform="rotate(8 192 55)"/>
+    <ellipse cx="211" cy="68" rx="10" ry="14" transform="rotate(28 211 68)"/>
+  </g>
+  <text x="180" y="166" text-anchor="middle" fill="#24594e" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" letter-spacing="2">PET FRIENDLY</text>
+</svg>
+
